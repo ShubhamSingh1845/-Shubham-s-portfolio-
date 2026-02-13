@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "Library Management System",
+      "imageUrl": "https://images.unsplash.com/photo-1602722053020-af31042989d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaWJyYXJ5JTIwYm9va3N8ZW58MHx8fHwxNzcwODU5ODQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library books"
+    },
+    {
+      "id": "project-2",
+      "description": "Hospital Patient Management System",
+      "imageUrl": "https://images.unsplash.com/photo-1586534738560-438efdf1d205?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3NwaXRhbCUyMGNvcnJpZG9yfGVufDB8fHx8MTc3MDk3OTYyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hospital corridor"
+    },
+    {
+      "id": "project-3",
+      "description": "Bank Queue Management System",
+      "imageUrl": "https://images.unsplash.com/photo-1765845216361-0b98d6b7d4ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW5rJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzcwOTA1MTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bank interior"
+    }
+  ]
+}
